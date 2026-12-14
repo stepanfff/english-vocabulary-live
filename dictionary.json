@@ -200,7 +200,8 @@
     "pron": "айдэ́нтафа́й",
     "ru": "определять, идентифицировать",
     "ruVariants": [
-      "определять, распознавать, идентифицировать"
+      "определять, распознавать, идентифицировать",
+      "идентифицировать, определять, распознавать"
     ],
     "aliases": [
       "определять",
@@ -209,7 +210,8 @@
       "идентификация",
       "определить",
       "узнавать",
-      "распознавать"
+      "распознавать",
+      "идентифицировать, определять, распознавать"
     ],
     "locations": [
       {
@@ -227,12 +229,21 @@
         "set": "lex3",
         "ruOverride": "определять, распознавать, идентифицировать",
         "pronOverride": "айдэ́нтифай"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 16,
+        "set": "unified",
+        "ruOverride": "идентифицировать, определять, распознавать"
       }
     ],
     "speak": "identify",
     "sets": [
       "new",
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -3048,7 +3059,8 @@
       "содержимое",
       "содержит",
       "включать",
-      "вмещать"
+      "вмещать",
+      "содержать, включать, вмещать"
     ],
     "locations": [
       {
@@ -3082,13 +3094,22 @@
         "set": "lex3",
         "ruOverride": "содержать, включать, вмещать",
         "pronOverride": "кэнтэ́йн"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 8,
+        "set": "unified",
+        "ruOverride": "содержать, включать, вмещать"
       }
     ],
     "speak": "contain",
     "sets": [
       "new",
       "old",
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -8274,6 +8295,9 @@
     "speak": "Network",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "сетевая структура"
     ]
   },
   {
@@ -8298,6 +8322,12 @@
     "speak": "Network classification",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "виды сетей",
+      "типы компьютерных сетей",
+      "классификация компьютерных сетей",
+      "система классификации сетей"
     ]
   },
   {
@@ -8322,6 +8352,11 @@
     "speak": "Connection method",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "метод подключения",
+      "способ соединения",
+      "как соединяются устройства"
     ]
   },
   {
@@ -8346,6 +8381,9 @@
     "speak": "Computer network",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "сеть компьютеров"
     ]
   },
   {
@@ -8395,6 +8433,11 @@
     "speak": "Interconnect",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "объединять устройства",
+      "соединять устройства между собой",
+      "связывать устройства"
     ]
   },
   {
@@ -8419,6 +8462,11 @@
     "speak": "Optical fiber",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "оптоволокно",
+      "оптический световод",
+      "волоконный световод"
     ]
   },
   {
@@ -8443,6 +8491,12 @@
     "speak": "Ethernet",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "эзернет",
+      "технология эзернет",
+      "проводная сетевая технология",
+      "проводная сеть"
     ]
   },
   {
@@ -8467,6 +8521,14 @@
     "speak": "Wireless LAN",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "беспроводная сеть",
+      "локальная беспроводная сеть",
+      "вай фай сеть",
+      "wi fi сеть",
+      "вайфай",
+      "вай фай"
     ]
   },
   {
@@ -8491,6 +8553,13 @@
     "speak": "Home PNA",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "домашняя сеть по телефонной линии",
+      "сеть по телефонному кабелю",
+      "домашняя сеть через телефонную проводку",
+      "сеть по телефонной линии",
+      "хоум пи эн эй"
     ]
   },
   {
@@ -8515,6 +8584,10 @@
     "speak": "Power line communication",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "связь через электросеть",
+      "передача по линиям электропередачи"
     ]
   },
   {
@@ -8539,6 +8612,10 @@
     "speak": "Physical wiring",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "физическая кабельная разводка",
+      "кабельное соединение"
     ]
   },
   {
@@ -8563,6 +8640,11 @@
     "speak": "Hub",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "сетевой концентратор",
+      "хаб",
+      "центральный сетевой узел"
     ]
   },
   {
@@ -8587,6 +8669,10 @@
     "speak": "Switch",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "сетевой коммутатор",
+      "коммутатор сети"
     ]
   },
   {
@@ -8611,6 +8697,9 @@
     "speak": "Bridge",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "мост сети"
     ]
   },
   {
@@ -8621,7 +8710,8 @@
     "ruVariants": [],
     "aliases": [
       "маршрутизатор",
-      "роутер"
+      "роутер",
+      "маршрутизатор, роутер"
     ],
     "locations": [
       {
@@ -8630,11 +8720,23 @@
         "group": "l3_net",
         "order": 19,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Первое фото · слова",
+        "group": "unified_photo1_words",
+        "order": 10,
+        "set": "unified",
+        "ruOverride": "маршрутизатор, роутер"
       }
     ],
     "speak": "Router",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
+    ],
+    "voiceAliases": [
+      "сетевой маршрутизатор"
     ]
   },
   {
@@ -8683,6 +8785,10 @@
     "speak": "Infrared signals",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "ик сигналы",
+      "инфракрасное излучение"
     ]
   },
   {
@@ -8707,6 +8813,9 @@
     "speak": "Transmission medium",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "канал передачи данных"
     ]
   },
   {
@@ -8731,6 +8840,10 @@
     "speak": "High-speed local area network",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "быстрая локальная сеть",
+      "высокоскоростная лан"
     ]
   },
   {
@@ -8755,6 +8868,10 @@
     "speak": "Wired technologies",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "технологии проводной передачи",
+      "проводные сетевые технологии"
     ]
   },
   {
@@ -8779,6 +8896,9 @@
     "speak": "Wireless technologies",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "беспроводные сетевые технологии"
     ]
   },
   {
@@ -8803,6 +8923,10 @@
     "speak": "Twisted pair",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "скрученная пара проводов",
+      "пара витых проводов"
     ]
   },
   {
@@ -8828,6 +8952,10 @@
     "speak": "Telecommunication",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "телекоммуникации",
+      "связь на расстоянии"
     ]
   },
   {
@@ -8852,6 +8980,10 @@
     "speak": "Insulated copper wire",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "медный провод в изоляции",
+      "изолированный провод из меди"
     ]
   },
   {
@@ -8876,6 +9008,10 @@
     "speak": "Voice and data transmission",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "передача речи и данных",
+      "передача голосовой информации и данных"
     ]
   },
   {
@@ -8900,6 +9036,10 @@
     "speak": "Crosstalk",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "перекрестная наводка",
+      "взаимные помехи"
     ]
   },
   {
@@ -8924,6 +9064,9 @@
     "speak": "Electromagnetic induction",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "электромагнитная наводка"
     ]
   },
   {
@@ -8948,6 +9091,9 @@
     "speak": "Transmission speed",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "скорость передачи информации"
     ]
   },
   {
@@ -8996,6 +9142,9 @@
     "speak": "Aluminum wire",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "провод из алюминия"
     ]
   },
   {
@@ -9020,6 +9169,9 @@
     "speak": "Insulating layer",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "изоляционная оболочка"
     ]
   },
   {
@@ -9045,6 +9197,10 @@
     "speak": "Interference",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "электромагнитные помехи",
+      "помехи в сигнале"
     ]
   },
   {
@@ -9070,6 +9226,10 @@
     "speak": "Distortion",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "искажение сигнала",
+      "деформация сигнала"
     ]
   },
   {
@@ -9094,6 +9254,10 @@
     "speak": "Optical fiber cable",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "оптический кабель",
+      "кабель из оптического волокна"
     ]
   },
   {
@@ -9118,6 +9282,10 @@
     "speak": "Protective layers",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "защитная оболочка",
+      "защитное покрытие"
     ]
   },
   {
@@ -9142,6 +9310,10 @@
     "speak": "Signal loss",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "затухание сигнала",
+      "ослабление сигнала"
     ]
   },
   {
@@ -9190,6 +9362,10 @@
     "speak": "Terrestrial microwave",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "наземная свч связь",
+      "наземная микроволновая передача"
     ]
   },
   {
@@ -9214,6 +9390,9 @@
     "speak": "Transmitter",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "устройство передачи сигнала"
     ]
   },
   {
@@ -9239,6 +9418,10 @@
     "speak": "Receiver",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "приемное устройство",
+      "приемник сигнала"
     ]
   },
   {
@@ -9263,6 +9446,9 @@
     "speak": "Satellite dish",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "параболическая антенна"
     ]
   },
   {
@@ -9287,6 +9473,9 @@
     "speak": "Low-gigahertz range",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "низкий гигагерцовый диапазон"
     ]
   },
   {
@@ -9311,6 +9500,9 @@
     "speak": "Line-of-sight",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "прямая линия видимости"
     ]
   },
   {
@@ -9335,6 +9527,9 @@
     "speak": "Communication satellite",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "спутник телекоммуникаций"
     ]
   },
   {
@@ -9359,6 +9554,10 @@
     "speak": "Cellular systems",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "сотовая связь",
+      "мобильная связь"
     ]
   },
   {
@@ -9383,6 +9582,9 @@
     "speak": "Radio relay antenna",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "антенна радиорелейной связи"
     ]
   },
   {
@@ -9407,6 +9609,9 @@
     "speak": "High-frequency radio technology",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "высокочастотная радиосвязь"
     ]
   },
   {
@@ -9431,6 +9636,9 @@
     "speak": "Low-frequency radio technology",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "низкочастотная радиосвязь"
     ]
   },
   {
@@ -9455,6 +9663,9 @@
     "speak": "Spread spectrum technology",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "расширение спектра"
     ]
   },
   {
@@ -9479,6 +9690,10 @@
     "speak": "Infrared communication",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "ик связь",
+      "связь по инфракрасному каналу"
     ]
   },
   {
@@ -9503,6 +9718,12 @@
     "speak": "Peer to peer",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "одноранговая сеть",
+      "пиринговая сеть",
+      "связь между равноправными узлами",
+      "пир ту пир"
     ]
   },
   {
@@ -9527,6 +9748,10 @@
     "speak": "Designed and tested the first Ethernet network",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "спроектировал и протестировал первую сеть ethernet",
+      "разработал первую сеть ethernet"
     ]
   },
   {
@@ -9551,6 +9776,9 @@
     "speak": "Physical method of cabling",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "способ прокладки кабеля"
     ]
   },
   {
@@ -9575,6 +9803,11 @@
     "speak": "To govern communication",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "управлять обменом данными",
+      "управлять передачей данных",
+      "регулировать передачу данных"
     ]
   },
   {
@@ -9601,6 +9834,10 @@
     "speak": "Issues involved with Ethernet",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "проблемы связанные с ethernet",
+      "вопросы по ethernet"
     ]
   },
   {
@@ -9625,6 +9862,10 @@
     "speak": "The most widely deployed network technology in the world",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "самая распространенная сетевая технология в мире",
+      "наиболее распространенная в мире сетевая технология"
     ]
   },
   {
@@ -9650,6 +9891,9 @@
     "speak": "To address the issues",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "решать проблемы"
     ]
   },
   {
@@ -9675,6 +9919,11 @@
     "speak": "To provide a foundation",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "создать основу",
+      "заложить основу",
+      "обеспечить базу"
     ]
   },
   {
@@ -9723,6 +9972,10 @@
     "speak": "Communication over a single cable",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "передача данных по одному кабелю",
+      "связь через один кабель"
     ]
   },
   {
@@ -9747,6 +10000,10 @@
     "speak": "Without requiring any modification",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "без внесения изменений",
+      "не требуя изменений"
     ]
   },
   {
@@ -9771,6 +10028,10 @@
     "speak": "Traditionally operating within a single building",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "работать в пределах одного здания",
+      "функционировать внутри одного здания"
     ]
   },
   {
@@ -9795,6 +10056,10 @@
     "speak": "Connecting devices in close proximity",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "подключение устройств рядом друг с другом",
+      "соединение близко расположенных устройств"
     ]
   },
   {
@@ -9819,6 +10084,10 @@
     "speak": "To increase distances considerably",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "значительно увеличивать расстояние",
+      "увеличивать дальность"
     ]
   },
   {
@@ -9844,6 +10113,10 @@
     "speak": "Modern advancements",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "новейшие достижения",
+      "современные усовершенствования"
     ]
   },
   {
@@ -9869,6 +10142,9 @@
     "speak": "Deploy",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "разворачивать"
     ]
   },
   {
@@ -9894,6 +10170,9 @@
     "speak": "Proximity",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "рядом расположенные"
     ]
   },
   {
@@ -9919,6 +10198,9 @@
     "speak": "Disperse",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "распределять по территории"
     ]
   },
   {
@@ -9944,6 +10226,9 @@
     "speak": "Span",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "охватывать расстояние"
     ]
   },
   {
@@ -9951,11 +10236,15 @@
     "en": "Share",
     "pron": "шэр",
     "ru": "делиться, разделять, совместно использовать",
-    "ruVariants": [],
+    "ruVariants": [
+      "делиться, совместно использовать, распределять"
+    ],
     "aliases": [
       "делиться",
       "разделять",
-      "совместно использовать"
+      "совместно использовать",
+      "делиться, совместно использовать, распределять",
+      "распределять"
     ],
     "locations": [
       {
@@ -9964,11 +10253,20 @@
         "group": "l3_ether_vocab",
         "order": 5,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 3,
+        "set": "unified",
+        "ruOverride": "делиться, совместно использовать, распределять"
       }
     ],
     "speak": "Share",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -9994,6 +10292,9 @@
     "speak": "Advancement",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "усовершенствование"
     ]
   },
   {
@@ -10026,11 +10327,14 @@
     "en": "Cable",
     "pron": "кэ́йбл",
     "ru": "кабель, трос, провод",
-    "ruVariants": [],
+    "ruVariants": [
+      "кабель, провод, трос"
+    ],
     "aliases": [
       "кабель",
       "трос",
-      "провод"
+      "провод",
+      "кабель, провод, трос"
     ],
     "locations": [
       {
@@ -10039,11 +10343,20 @@
         "group": "l3_ether_vocab",
         "order": 9,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 9,
+        "set": "unified",
+        "ruOverride": "кабель, провод, трос"
       }
     ],
     "speak": "Cable",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -10269,6 +10582,10 @@
     "speak": "To work on a way to do something",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "разрабатывать способ",
+      "работать над способом"
     ]
   },
   {
@@ -10293,6 +10610,10 @@
     "speak": "To be common to something",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "быть характерным для",
+      "быть общим для"
     ]
   },
   {
@@ -10317,6 +10638,9 @@
     "speak": "To have the ability to do something",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "иметь возможность"
     ]
   },
   {
@@ -10341,6 +10665,10 @@
     "speak": "To make something impracticable",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "делать невозможным",
+      "делать неосуществимым"
     ]
   },
   {
@@ -10365,6 +10693,9 @@
     "speak": "Geographically dispersed",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "территориально распределенный"
     ]
   },
   {
@@ -10389,6 +10720,9 @@
     "speak": "Computer networking",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "создание компьютерных сетей"
     ]
   },
   {
@@ -10486,6 +10820,10 @@
     "speak": "To provide a path along which the electronic signals will travel",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "обеспечивать путь для электронных сигналов",
+      "маршрут прохождения сигналов"
     ]
   },
   {
@@ -10510,6 +10848,10 @@
     "speak": "To specify a set of rules",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "устанавливать набор правил",
+      "определять правила"
     ]
   },
   {
@@ -10534,6 +10876,10 @@
     "speak": "Explicit minimum and maximum lengths for frames",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "точные минимальная и максимальная длины кадров",
+      "минимальная и максимальная длина фреймов"
     ]
   },
   {
@@ -10558,6 +10904,10 @@
     "speak": "A set of required pieces of information",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "набор необходимых сведений",
+      "обязательная информация"
     ]
   },
   {
@@ -10582,6 +10932,10 @@
     "speak": "To include both a destination address and a source address",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "включать адрес отправителя и получателя",
+      "содержать адреса источника и назначения"
     ]
   },
   {
@@ -10606,6 +10960,10 @@
     "speak": "To identify the recipient of the message",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "определять адресата",
+      "идентифицировать получателя"
     ]
   },
   {
@@ -10637,11 +10995,15 @@
     "en": "Analogous",
     "pron": "эна́лэгэс",
     "ru": "аналогичный, подобный, сходный",
-    "ruVariants": [],
+    "ruVariants": [
+      "аналогичный, подобный, схожий"
+    ],
     "aliases": [
       "аналогичный",
       "подобный",
-      "сходный"
+      "сходный",
+      "аналогичный, подобный, схожий",
+      "схожий"
     ],
     "locations": [
       {
@@ -10650,11 +11012,23 @@
         "group": "l3_terms_vocab",
         "order": 1,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 1,
+        "set": "unified",
+        "ruOverride": "аналогичный, подобный, схожий"
       }
     ],
     "speak": "Analogous",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
+    ],
+    "voiceAliases": [
+      "похожий"
     ]
   },
   {
@@ -10665,7 +11039,8 @@
     "ruVariants": [],
     "aliases": [
       "узел",
-      "точка соединения"
+      "точка соединения",
+      "узел, точка соединения"
     ],
     "locations": [
       {
@@ -10674,11 +11049,32 @@
         "group": "l3_terms_vocab",
         "order": 2,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Первое фото · слова",
+        "group": "unified_photo1_words",
+        "order": 8,
+        "set": "unified",
+        "ruOverride": "узел, точка соединения"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 2,
+        "set": "unified",
+        "ruOverride": "узел, точка соединения"
       }
     ],
     "speak": "Node",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
+    ],
+    "voiceAliases": [
+      "узел сети",
+      "точка сети"
     ]
   },
   {
@@ -10690,7 +11086,8 @@
     "aliases": [
       "правило",
       "норма",
-      "предписание"
+      "предписание",
+      "правило, норма, предписание"
     ],
     "locations": [
       {
@@ -10699,11 +11096,20 @@
         "group": "l3_terms_vocab",
         "order": 3,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 4,
+        "set": "unified",
+        "ruOverride": "правило, норма, предписание"
       }
     ],
     "speak": "Rule",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -10714,7 +11120,8 @@
     "ruVariants": [],
     "aliases": [
       "коаксиальный",
-      "соосный"
+      "соосный",
+      "коаксиальный, соосный"
     ],
     "locations": [
       {
@@ -10723,11 +11130,20 @@
         "group": "l3_terms_vocab",
         "order": 4,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 5,
+        "set": "unified",
+        "ruOverride": "коаксиальный, соосный"
       }
     ],
     "speak": "Coaxial",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -10739,7 +11155,8 @@
     "aliases": [
       "переменный",
       "изменяемый",
-      "непостоянный"
+      "непостоянный",
+      "переменный, изменяемый, непостоянный"
     ],
     "locations": [
       {
@@ -10748,11 +11165,20 @@
         "group": "l3_terms_vocab",
         "order": 5,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 6,
+        "set": "unified",
+        "ruOverride": "переменный, изменяемый, непостоянный"
       }
     ],
     "speak": "Variable",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -10760,11 +11186,15 @@
     "en": "Medium",
     "pron": "ми́диэм",
     "ru": "среда, средство, носитель",
-    "ruVariants": [],
+    "ruVariants": [
+      "среда, носитель, средство передачи"
+    ],
     "aliases": [
       "среда",
       "средство",
-      "носитель"
+      "носитель",
+      "среда, носитель, средство передачи",
+      "средство передачи"
     ],
     "locations": [
       {
@@ -10773,11 +11203,24 @@
         "group": "l3_terms_vocab",
         "order": 6,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 7,
+        "set": "unified",
+        "ruOverride": "среда, носитель, средство передачи"
       }
     ],
     "speak": "Medium",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
+    ],
+    "voiceAliases": [
+      "носитель данных",
+      "среда передачи сигнала"
     ]
   },
   {
@@ -10785,11 +11228,16 @@
     "en": "Explicit",
     "pron": "икспли́сит",
     "ru": "явный, точный, недвусмысленный",
-    "ruVariants": [],
+    "ruVariants": [
+      "явный, точный, однозначный, чёткий"
+    ],
     "aliases": [
       "явный",
       "точный",
-      "недвусмысленный"
+      "недвусмысленный",
+      "явный, точный, однозначный, чёткий",
+      "однозначный",
+      "чёткий"
     ],
     "locations": [
       {
@@ -10798,11 +11246,23 @@
         "group": "l3_terms_vocab",
         "order": 8,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 10,
+        "set": "unified",
+        "ruOverride": "явный, точный, однозначный, чёткий"
       }
     ],
     "speak": "Explicit",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
+    ],
+    "voiceAliases": [
+      "четкий"
     ]
   },
   {
@@ -10814,7 +11274,8 @@
     "aliases": [
       "ссылаться",
       "относиться",
-      "упоминать"
+      "упоминать",
+      "ссылаться, относиться, упоминать"
     ],
     "locations": [
       {
@@ -10823,11 +11284,20 @@
         "group": "l3_terms_vocab",
         "order": 9,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 11,
+        "set": "unified",
+        "ruOverride": "ссылаться, относиться, упоминать"
       }
     ],
     "speak": "Refer",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -10835,12 +11305,15 @@
     "en": "Chunk",
     "pron": "чанк",
     "ru": "кусок, часть, фрагмент, блок",
-    "ruVariants": [],
+    "ruVariants": [
+      "часть, фрагмент, блок, кусок"
+    ],
     "aliases": [
       "кусок",
       "часть",
       "фрагмент",
-      "блок"
+      "блок",
+      "часть, фрагмент, блок, кусок"
     ],
     "locations": [
       {
@@ -10849,11 +11322,23 @@
         "group": "l3_terms_vocab",
         "order": 10,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 12,
+        "set": "unified",
+        "ruOverride": "часть, фрагмент, блок, кусок"
       }
     ],
     "speak": "Chunk",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
+    ],
+    "voiceAliases": [
+      "блок данных"
     ]
   },
   {
@@ -10861,11 +11346,15 @@
     "en": "Path",
     "pron": "пас",
     "ru": "путь, маршрут, дорожка",
-    "ruVariants": [],
+    "ruVariants": [
+      "путь, маршрут, направление"
+    ],
     "aliases": [
       "путь",
       "маршрут",
-      "дорожка"
+      "дорожка",
+      "путь, маршрут, направление",
+      "направление"
     ],
     "locations": [
       {
@@ -10874,11 +11363,23 @@
         "group": "l3_terms_vocab",
         "order": 11,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 13,
+        "set": "unified",
+        "ruOverride": "путь, маршрут, направление"
       }
     ],
     "speak": "Path",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
+    ],
+    "voiceAliases": [
+      "путь передачи данных"
     ]
   },
   {
@@ -10886,11 +11387,15 @@
     "en": "Specify",
     "pron": "спэ́сифай",
     "ru": "определять, уточнять, указывать",
-    "ruVariants": [],
+    "ruVariants": [
+      "указывать, определять, уточнять, конкретизировать"
+    ],
     "aliases": [
       "определять",
       "уточнять",
-      "указывать"
+      "указывать",
+      "указывать, определять, уточнять, конкретизировать",
+      "конкретизировать"
     ],
     "locations": [
       {
@@ -10899,11 +11404,20 @@
         "group": "l3_terms_vocab",
         "order": 12,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 14,
+        "set": "unified",
+        "ruOverride": "указывать, определять, уточнять, конкретизировать"
       }
     ],
     "speak": "Specify",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -10914,7 +11428,8 @@
     "ruVariants": [],
     "aliases": [
       "волокно",
-      "нить"
+      "нить",
+      "волокно, нить"
     ],
     "locations": [
       {
@@ -10923,11 +11438,20 @@
         "group": "l3_terms_vocab",
         "order": 13,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 15,
+        "set": "unified",
+        "ruOverride": "волокно, нить"
       }
     ],
     "speak": "Fiber",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -10935,11 +11459,14 @@
     "en": "Attach",
     "pron": "этэ́ч",
     "ru": "присоединять, прикреплять, подключать",
-    "ruVariants": [],
+    "ruVariants": [
+      "прикреплять, присоединять, подключать"
+    ],
     "aliases": [
       "присоединять",
       "прикреплять",
-      "подключать"
+      "подключать",
+      "прикреплять, присоединять, подключать"
     ],
     "locations": [
       {
@@ -10948,11 +11475,20 @@
         "group": "l3_terms_vocab",
         "order": 15,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 17,
+        "set": "unified",
+        "ruOverride": "прикреплять, присоединять, подключать"
       }
     ],
     "speak": "Attach",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -10960,10 +11496,14 @@
     "en": "Predicate",
     "pron": "прэ́дикэт",
     "ru": "сказуемое, предикат",
-    "ruVariants": [],
+    "ruVariants": [
+      "предикат, сказуемое, логическое условие"
+    ],
     "aliases": [
       "сказуемое",
-      "предикат"
+      "предикат",
+      "предикат, сказуемое, логическое условие",
+      "логическое условие"
     ],
     "locations": [
       {
@@ -10972,11 +11512,20 @@
         "group": "l3_terms_vocab",
         "order": 16,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 18,
+        "set": "unified",
+        "ruOverride": "предикат, сказуемое, логическое условие"
       }
     ],
     "speak": "Predicate",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -10984,11 +11533,15 @@
     "en": "Twist",
     "pron": "туист",
     "ru": "скручивать, перекручивать, поворачивать",
-    "ruVariants": [],
+    "ruVariants": [
+      "скручивать, перекручивать, свивать"
+    ],
     "aliases": [
       "скручивать",
       "перекручивать",
-      "поворачивать"
+      "поворачивать",
+      "скручивать, перекручивать, свивать",
+      "свивать"
     ],
     "locations": [
       {
@@ -10997,11 +11550,20 @@
         "group": "l3_terms_vocab",
         "order": 17,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 19,
+        "set": "unified",
+        "ruOverride": "скручивать, перекручивать, свивать"
       }
     ],
     "speak": "Twist",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -11009,11 +11571,15 @@
     "en": "Destination",
     "pron": "дэстинэ́йшэн",
     "ru": "назначение, пункт назначения, конечная точка",
-    "ruVariants": [],
+    "ruVariants": [
+      "назначение, пункт назначения, место назначения"
+    ],
     "aliases": [
       "назначение",
       "пункт назначения",
-      "конечная точка"
+      "конечная точка",
+      "назначение, пункт назначения, место назначения",
+      "место назначения"
     ],
     "locations": [
       {
@@ -11022,11 +11588,23 @@
         "group": "l3_terms_vocab",
         "order": 18,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 20,
+        "set": "unified",
+        "ruOverride": "назначение, пункт назначения, место назначения"
       }
     ],
     "speak": "Destination",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
+    ],
+    "voiceAliases": [
+      "адрес назначения"
     ]
   },
   {
@@ -11037,7 +11615,8 @@
     "ruVariants": [],
     "aliases": [
       "получатель",
-      "адресат"
+      "адресат",
+      "получатель, адресат"
     ],
     "locations": [
       {
@@ -11046,11 +11625,20 @@
         "group": "l3_terms_vocab",
         "order": 19,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · слова",
+        "group": "unified_photo2_words",
+        "order": 21,
+        "set": "unified",
+        "ruOverride": "получатель, адресат"
       }
     ],
     "speak": "Recipient",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -11058,10 +11646,14 @@
     "en": "Protocol",
     "pron": "про́утэкол",
     "ru": "протокол, набор правил взаимодействия",
-    "ruVariants": [],
+    "ruVariants": [
+      "протокол, свод правил"
+    ],
     "aliases": [
       "протокол",
-      "набор правил взаимодействия"
+      "набор правил взаимодействия",
+      "протокол, свод правил",
+      "свод правил"
     ],
     "locations": [
       {
@@ -11070,11 +11662,23 @@
         "group": "l3_terms_vocab",
         "order": 20,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Первое фото · слова",
+        "group": "unified_photo1_words",
+        "order": 9,
+        "set": "unified",
+        "ruOverride": "протокол, свод правил"
       }
     ],
     "speak": "Protocol",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
+    ],
+    "voiceAliases": [
+      "протокол связи"
     ]
   },
   {
@@ -11126,6 +11730,10 @@
     "speak": "Frame",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "кадр сети",
+      "сетевой фрейм"
     ]
   },
   {
@@ -11133,7 +11741,9 @@
     "en": "Coaxial copper cable",
     "pron": "коуэ́ксиэл ко́пэр кэ́йбл",
     "ru": "коаксиальный медный кабель, медный коаксиальный кабель",
-    "ruVariants": [],
+    "ruVariants": [
+      "коаксиальный медный кабель"
+    ],
     "aliases": [
       "коаксиальный медный кабель",
       "медный коаксиальный кабель"
@@ -11145,11 +11755,20 @@
         "group": "l3_terms_vocab",
         "order": 23,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · словосочетания",
+        "group": "unified_photo2_phrases",
+        "order": 1,
+        "set": "unified",
+        "ruOverride": "коаксиальный медный кабель"
       }
     ],
     "speak": "Coaxial copper cable",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -11157,10 +11776,15 @@
     "en": "Variably sized chunks of information",
     "pron": "вэ́риэбли сайзд чанкс эв информэ́йшэн",
     "ru": "фрагменты информации переменного размера, блоки данных различной длины",
-    "ruVariants": [],
+    "ruVariants": [
+      "блоки информации переменного размера, фрагменты информации различного объёма"
+    ],
     "aliases": [
       "фрагменты информации переменного размера",
-      "блоки данных различной длины"
+      "блоки данных различной длины",
+      "блоки информации переменного размера, фрагменты информации различного объёма",
+      "блоки информации переменного размера",
+      "фрагменты информации различного объёма"
     ],
     "locations": [
       {
@@ -11169,11 +11793,24 @@
         "group": "l3_terms_vocab",
         "order": 24,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · словосочетания",
+        "group": "unified_photo2_phrases",
+        "order": 2,
+        "set": "unified",
+        "ruOverride": "блоки информации переменного размера, фрагменты информации различного объёма"
       }
     ],
     "speak": "Variably sized chunks of information",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
+    ],
+    "voiceAliases": [
+      "фрагменты информации разного размера",
+      "блоки данных переменной длины"
     ]
   },
   {
@@ -11181,11 +11818,14 @@
     "en": "Source address",
     "pron": "сорс эдрэ́с",
     "ru": "исходный адрес, адрес источника, адрес отправителя",
-    "ruVariants": [],
+    "ruVariants": [
+      "адрес источника, адрес отправителя"
+    ],
     "aliases": [
       "исходный адрес",
       "адрес источника",
-      "адрес отправителя"
+      "адрес отправителя",
+      "адрес источника, адрес отправителя"
     ],
     "locations": [
       {
@@ -11194,11 +11834,20 @@
         "group": "l3_terms_vocab",
         "order": 25,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · словосочетания",
+        "group": "unified_photo2_phrases",
+        "order": 3,
+        "set": "unified",
+        "ruOverride": "адрес источника, адрес отправителя"
       }
     ],
     "speak": "Source address",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -11209,7 +11858,8 @@
     "ruVariants": [],
     "aliases": [
       "адрес назначения",
-      "адрес получателя"
+      "адрес получателя",
+      "адрес назначения, адрес получателя"
     ],
     "locations": [
       {
@@ -11218,11 +11868,20 @@
         "group": "l3_terms_vocab",
         "order": 26,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · словосочетания",
+        "group": "unified_photo2_phrases",
+        "order": 7,
+        "set": "unified",
+        "ruOverride": "адрес назначения, адрес получателя"
       }
     ],
     "speak": "Destination address",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -11230,10 +11889,15 @@
     "en": "Uniquely identify the node",
     "pron": "юни́кли айдэ́нтифай зэ ноуд",
     "ru": "однозначно идентифицировать узел, точно определять узел",
-    "ruVariants": [],
+    "ruVariants": [
+      "однозначно определять узел, уникально идентифицировать узел"
+    ],
     "aliases": [
       "однозначно идентифицировать узел",
-      "точно определять узел"
+      "точно определять узел",
+      "однозначно определять узел, уникально идентифицировать узел",
+      "однозначно определять узел",
+      "уникально идентифицировать узел"
     ],
     "locations": [
       {
@@ -11242,11 +11906,24 @@
         "group": "l3_terms_vocab",
         "order": 27,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · словосочетания",
+        "group": "unified_photo2_phrases",
+        "order": 4,
+        "set": "unified",
+        "ruOverride": "однозначно определять узел, уникально идентифицировать узел"
       }
     ],
     "speak": "Uniquely identify the node",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
+    ],
+    "voiceAliases": [
+      "однозначно определить узел",
+      "уникально идентифицировать узел"
     ]
   },
   {
@@ -11254,11 +11931,15 @@
     "en": "To be analogous to something",
     "pron": "ту би эна́лэгэс ту са́мсинг",
     "ru": "быть аналогичным чему-либо, быть подобным, быть похожим",
-    "ruVariants": [],
+    "ruVariants": [
+      "быть аналогичным чему-либо, быть похожим на что-либо"
+    ],
     "aliases": [
       "быть аналогичным чему-либо",
       "быть подобным",
-      "быть похожим"
+      "быть похожим",
+      "быть аналогичным чему-либо, быть похожим на что-либо",
+      "быть похожим на что-либо"
     ],
     "locations": [
       {
@@ -11267,11 +11948,23 @@
         "group": "l3_terms_vocab",
         "order": 28,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Второе фото · словосочетания",
+        "group": "unified_photo2_phrases",
+        "order": 6,
+        "set": "unified",
+        "ruOverride": "быть аналогичным чему-либо, быть похожим на что-либо"
       }
     ],
     "speak": "To be analogous to something",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
+    ],
+    "voiceAliases": [
+      "быть аналогичным"
     ]
   },
   {
@@ -11296,6 +11989,9 @@
     "speak": "Young technology",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "новая технология"
     ]
   },
   {
@@ -11320,6 +12016,10 @@
     "speak": "To crisscross the globe",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "пересекать земной шар",
+      "оплетать весь мир"
     ]
   },
   {
@@ -11344,6 +12044,9 @@
     "speak": "A system with two main components",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "система из двух основных компонентов"
     ]
   },
   {
@@ -11368,6 +12071,10 @@
     "speak": "To carry terabits of information",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "передавать терабиты данных",
+      "переносить терабиты информации"
     ]
   },
   {
@@ -11393,6 +12100,9 @@
     "speak": "To include everything from ... to ...",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "охватывать все от одного до другого"
     ]
   },
   {
@@ -11400,10 +12110,15 @@
     "en": "Malleable system",
     "pron": "мэ́лиэбл си́стэм",
     "ru": "гибкая система, изменяемая система",
-    "ruVariants": [],
+    "ruVariants": [
+      "гибкая, податливая система"
+    ],
     "aliases": [
       "гибкая система",
-      "изменяемая система"
+      "изменяемая система",
+      "гибкая, податливая система",
+      "гибкая",
+      "податливая система"
     ],
     "locations": [
       {
@@ -11412,11 +12127,20 @@
         "group": "l3_internet_ex1",
         "order": 6,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Первое фото · словосочетания",
+        "group": "unified_photo1_phrases",
+        "order": 4,
+        "set": "unified",
+        "ruOverride": "гибкая, податливая система"
       }
     ],
     "speak": "Malleable system",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -11441,6 +12165,9 @@
     "speak": "To make up the backbone of the Internet",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "основа интернета"
     ]
   },
   {
@@ -11465,6 +12192,9 @@
     "speak": "A route of traffic",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "маршрут сетевого трафика"
     ]
   },
   {
@@ -11489,6 +12219,9 @@
     "speak": "Transmission lines",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "линии передачи"
     ]
   },
   {
@@ -11569,11 +12302,15 @@
     "en": "Backbone",
     "pron": "бэ́кбоун",
     "ru": "основа, костяк, магистральная сеть",
-    "ruVariants": [],
+    "ruVariants": [
+      "основа, костяк, магистраль сети"
+    ],
     "aliases": [
       "основа",
       "костяк",
-      "магистральная сеть"
+      "магистральная сеть",
+      "основа, костяк, магистраль сети",
+      "магистраль сети"
     ],
     "locations": [
       {
@@ -11582,11 +12319,23 @@
         "group": "l3_internet_vocab",
         "order": 1,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Первое фото · слова",
+        "group": "unified_photo1_words",
+        "order": 1,
+        "set": "unified",
+        "ruOverride": "основа, костяк, магистраль сети"
       }
     ],
     "speak": "Backbone",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
+    ],
+    "voiceAliases": [
+      "магистраль интернета"
     ]
   },
   {
@@ -11594,11 +12343,15 @@
     "en": "Client",
     "pron": "кла́йэнт",
     "ru": "клиент, заказчик, клиентское устройство",
-    "ruVariants": [],
+    "ruVariants": [
+      "клиент, пользователь"
+    ],
     "aliases": [
       "клиент",
       "заказчик",
-      "клиентское устройство"
+      "клиентское устройство",
+      "клиент, пользователь",
+      "пользователь"
     ],
     "locations": [
       {
@@ -11607,11 +12360,20 @@
         "group": "l3_internet_vocab",
         "order": 2,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Первое фото · слова",
+        "group": "unified_photo1_words",
+        "order": 2,
+        "set": "unified",
+        "ruOverride": "клиент, пользователь"
       }
     ],
     "speak": "Client",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -11619,11 +12381,14 @@
     "en": "Complete",
     "pron": "кэмпли́т",
     "ru": "завершать, выполнять, заканчивать",
-    "ruVariants": [],
+    "ruVariants": [
+      "завершать, заканчивать, выполнять"
+    ],
     "aliases": [
       "завершать",
       "выполнять",
-      "заканчивать"
+      "заканчивать",
+      "завершать, заканчивать, выполнять"
     ],
     "locations": [
       {
@@ -11632,11 +12397,20 @@
         "group": "l3_internet_vocab",
         "order": 3,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Первое фото · слова",
+        "group": "unified_photo1_words",
+        "order": 3,
+        "set": "unified",
+        "ruOverride": "завершать, заканчивать, выполнять"
       }
     ],
     "speak": "Complete",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -11644,11 +12418,15 @@
     "en": "Create",
     "pron": "криэ́йт",
     "ru": "создавать, разрабатывать, формировать",
-    "ruVariants": [],
+    "ruVariants": [
+      "создавать, образовывать, разрабатывать"
+    ],
     "aliases": [
       "создавать",
       "разрабатывать",
-      "формировать"
+      "формировать",
+      "создавать, образовывать, разрабатывать",
+      "образовывать"
     ],
     "locations": [
       {
@@ -11657,11 +12435,20 @@
         "group": "l3_internet_vocab",
         "order": 4,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Первое фото · слова",
+        "group": "unified_photo1_words",
+        "order": 4,
+        "set": "unified",
+        "ruOverride": "создавать, образовывать, разрабатывать"
       }
     ],
     "speak": "Create",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -11669,11 +12456,15 @@
     "en": "Crisscross",
     "pron": "кри́скрос",
     "ru": "пересекать, оплетать, перекрещиваться",
-    "ruVariants": [],
+    "ruVariants": [
+      "пересекать, перекрещивать"
+    ],
     "aliases": [
       "пересекать",
       "оплетать",
-      "перекрещиваться"
+      "перекрещиваться",
+      "пересекать, перекрещивать",
+      "перекрещивать"
     ],
     "locations": [
       {
@@ -11682,11 +12473,20 @@
         "group": "l3_internet_vocab",
         "order": 5,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Первое фото · слова",
+        "group": "unified_photo1_words",
+        "order": 5,
+        "set": "unified",
+        "ruOverride": "пересекать, перекрещивать"
       }
     ],
     "speak": "Crisscross",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -11694,11 +12494,15 @@
     "en": "End point",
     "pron": "энд пойнт",
     "ru": "конечная точка, конечный пункт, оконечное устройство",
-    "ruVariants": [],
+    "ruVariants": [
+      "конечная точка, конечный узел"
+    ],
     "aliases": [
       "конечная точка",
       "конечный пункт",
-      "оконечное устройство"
+      "оконечное устройство",
+      "конечная точка, конечный узел",
+      "конечный узел"
     ],
     "locations": [
       {
@@ -11707,11 +12511,20 @@
         "group": "l3_internet_vocab",
         "order": 6,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Первое фото · слова",
+        "group": "unified_photo1_words",
+        "order": 6,
+        "set": "unified",
+        "ruOverride": "конечная точка, конечный узел"
       }
     ],
     "speak": "End point",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -11719,12 +12532,15 @@
     "en": "Feature",
     "pron": "фи́чэр",
     "ru": "особенность, характеристика, свойство, функция",
-    "ruVariants": [],
+    "ruVariants": [
+      "особенность, характеристика, функция"
+    ],
     "aliases": [
       "особенность",
       "характеристика",
       "свойство",
-      "функция"
+      "функция",
+      "особенность, характеристика, функция"
     ],
     "locations": [
       {
@@ -11733,11 +12549,20 @@
         "group": "l3_internet_vocab",
         "order": 7,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Первое фото · слова",
+        "group": "unified_photo1_words",
+        "order": 7,
+        "set": "unified",
+        "ruOverride": "особенность, характеристика, функция"
       }
     ],
     "speak": "Feature",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -11748,7 +12573,8 @@
     "ruVariants": [],
     "aliases": [
       "сервер",
-      "обслуживающий компьютер"
+      "обслуживающий компьютер",
+      "сервер, обслуживающий компьютер"
     ],
     "locations": [
       {
@@ -11757,11 +12583,20 @@
         "group": "l3_internet_vocab",
         "order": 8,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Первое фото · слова",
+        "group": "unified_photo1_words",
+        "order": 11,
+        "set": "unified",
+        "ruOverride": "сервер, обслуживающий компьютер"
       }
     ],
     "speak": "Server",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -11769,12 +12604,15 @@
     "en": "Support",
     "pron": "сэпо́рт",
     "ru": "поддерживать, обеспечивать, поддержка, опора",
-    "ruVariants": [],
+    "ruVariants": [
+      "поддерживать, обеспечивать, поддержка"
+    ],
     "aliases": [
       "поддерживать",
       "обеспечивать",
       "поддержка",
-      "опора"
+      "опора",
+      "поддерживать, обеспечивать, поддержка"
     ],
     "locations": [
       {
@@ -11783,11 +12621,20 @@
         "group": "l3_internet_vocab",
         "order": 9,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Первое фото · слова",
+        "group": "unified_photo1_words",
+        "order": 12,
+        "set": "unified",
+        "ruOverride": "поддерживать, обеспечивать, поддержка"
       }
     ],
     "speak": "Support",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -11795,7 +12642,9 @@
     "en": "To become part of one's life",
     "pron": "ту бика́м парт эв уанз лайф",
     "ru": "становиться частью чьей-либо жизни, входить в жизнь человека",
-    "ruVariants": [],
+    "ruVariants": [
+      "становиться частью чьей-либо жизни"
+    ],
     "aliases": [
       "становиться частью чьей-либо жизни",
       "входить в жизнь человека"
@@ -11807,11 +12656,23 @@
         "group": "l3_internet_vocab",
         "order": 10,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Первое фото · словосочетания",
+        "group": "unified_photo1_phrases",
+        "order": 1,
+        "set": "unified",
+        "ruOverride": "становиться частью чьей-либо жизни"
       }
     ],
     "speak": "To become part of one's life",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
+    ],
+    "voiceAliases": [
+      "становиться частью жизни"
     ]
   },
   {
@@ -11819,10 +12680,14 @@
     "en": "To coin the term",
     "pron": "ту койн зэ тёрм",
     "ru": "вводить новый термин, придумывать термин",
-    "ruVariants": [],
+    "ruVariants": [
+      "вводить термин, придумывать термин"
+    ],
     "aliases": [
       "вводить новый термин",
-      "придумывать термин"
+      "придумывать термин",
+      "вводить термин, придумывать термин",
+      "вводить термин"
     ],
     "locations": [
       {
@@ -11831,11 +12696,24 @@
         "group": "l3_internet_vocab",
         "order": 11,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Первое фото · словосочетания",
+        "group": "unified_photo1_phrases",
+        "order": 2,
+        "set": "unified",
+        "ruOverride": "вводить термин, придумывать термин"
       }
     ],
     "speak": "To coin the term",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
+    ],
+    "voiceAliases": [
+      "придумать термин",
+      "ввести термин"
     ]
   },
   {
@@ -11846,7 +12724,8 @@
     "ruVariants": [],
     "aliases": [
       "трудно представить",
-      "сложно вообразить"
+      "сложно вообразить",
+      "трудно представить, сложно вообразить"
     ],
     "locations": [
       {
@@ -11855,11 +12734,20 @@
         "group": "l3_internet_vocab",
         "order": 12,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Первое фото · словосочетания",
+        "group": "unified_photo1_phrases",
+        "order": 3,
+        "set": "unified",
+        "ruOverride": "трудно представить, сложно вообразить"
       }
     ],
     "speak": "It's hard to imagine",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -11891,7 +12779,9 @@
     "en": "To seek on the Internet",
     "pron": "ту сик он зи и́нтэрнэт",
     "ru": "искать в Интернете, осуществлять поиск в сети",
-    "ruVariants": [],
+    "ruVariants": [
+      "искать в Интернете"
+    ],
     "aliases": [
       "искать в Интернете",
       "осуществлять поиск в сети"
@@ -11903,11 +12793,24 @@
         "group": "l3_internet_vocab",
         "order": 14,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Первое фото · словосочетания",
+        "group": "unified_photo1_phrases",
+        "order": 6,
+        "set": "unified",
+        "ruOverride": "искать в Интернете"
       }
     ],
     "speak": "To seek on the Internet",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
+    ],
+    "voiceAliases": [
+      "искать в сети",
+      "осуществлять поиск в интернете"
     ]
   },
   {
@@ -11915,10 +12818,14 @@
     "en": "To follow the sets of rules",
     "pron": "ту фо́лоу зэ сэтс эв рулз",
     "ru": "следовать наборам правил, соблюдать установленные правила",
-    "ruVariants": [],
+    "ruVariants": [
+      "следовать наборам правил, соблюдать правила"
+    ],
     "aliases": [
       "следовать наборам правил",
-      "соблюдать установленные правила"
+      "соблюдать установленные правила",
+      "следовать наборам правил, соблюдать правила",
+      "соблюдать правила"
     ],
     "locations": [
       {
@@ -11927,11 +12834,23 @@
         "group": "l3_internet_vocab",
         "order": 15,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Первое фото · словосочетания",
+        "group": "unified_photo1_phrases",
+        "order": 7,
+        "set": "unified",
+        "ruOverride": "следовать наборам правил, соблюдать правила"
       }
     ],
     "speak": "To follow the sets of rules",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
+    ],
+    "voiceAliases": [
+      "соблюдать наборы правил"
     ]
   },
   {
@@ -11939,10 +12858,15 @@
     "en": "To store information",
     "pron": "ту стор информэ́йшэн",
     "ru": "хранить информацию, сохранять данные",
-    "ruVariants": [],
+    "ruVariants": [
+      "хранить, сохранять информацию"
+    ],
     "aliases": [
       "хранить информацию",
-      "сохранять данные"
+      "сохранять данные",
+      "хранить, сохранять информацию",
+      "хранить",
+      "сохранять информацию"
     ],
     "locations": [
       {
@@ -11951,11 +12875,20 @@
         "group": "l3_internet_vocab",
         "order": 16,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Первое фото · словосочетания",
+        "group": "unified_photo1_phrases",
+        "order": 8,
+        "set": "unified",
+        "ruOverride": "хранить, сохранять информацию"
       }
     ],
     "speak": "To store information",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
     ]
   },
   {
@@ -11963,10 +12896,14 @@
     "en": "To create a network",
     "pron": "ту криэ́йт э нэ́туорк",
     "ru": "создавать сеть, формировать сеть",
-    "ruVariants": [],
+    "ruVariants": [
+      "создавать, формировать сеть"
+    ],
     "aliases": [
       "создавать сеть",
-      "формировать сеть"
+      "формировать сеть",
+      "создавать, формировать сеть",
+      "создавать"
     ],
     "locations": [
       {
@@ -11975,11 +12912,23 @@
         "group": "l3_internet_vocab",
         "order": 17,
         "set": "lex3"
+      },
+      {
+        "page": "",
+        "exercise": "Первое фото · словосочетания",
+        "group": "unified_photo1_phrases",
+        "order": 9,
+        "set": "unified",
+        "ruOverride": "создавать, формировать сеть"
       }
     ],
     "speak": "To create a network",
     "sets": [
-      "lex3"
+      "lex3",
+      "unified"
+    ],
+    "voiceAliases": [
+      "создавать компьютерную сеть"
     ]
   },
   {
@@ -12005,6 +12954,9 @@
     "speak": "To provide both ... and ...",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "обеспечивать и то и другое"
     ]
   },
   {
@@ -12053,6 +13005,9 @@
     "speak": "Computer virus",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "вирус"
     ]
   },
   {
@@ -12077,6 +13032,9 @@
     "speak": "Unwanted messages",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "спам"
     ]
   },
   {
@@ -12101,6 +13059,9 @@
     "speak": "Commercial advertising",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "реклама товаров"
     ]
   },
   {
@@ -12223,6 +13184,9 @@
     "speak": "To attach itself",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "прикрепляться к файлу"
     ]
   },
   {
@@ -12247,6 +13211,9 @@
     "speak": "To destroy data",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "разрушать данные"
     ]
   },
   {
@@ -12320,6 +13287,9 @@
     "speak": "Infected software",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "зараженные программы"
     ]
   },
   {
@@ -12395,6 +13365,9 @@
     "speak": "To remain dormant",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "оставаться в спящем состоянии"
     ]
   },
   {
@@ -12518,6 +13491,9 @@
     "speak": "To trigger",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "срабатывать"
     ]
   },
   {
@@ -12688,6 +13664,9 @@
     "speak": "To replicate",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "воспроизводить копии"
     ]
   },
   {
@@ -12762,6 +13741,10 @@
     "speak": "Backdoor",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "скрытый доступ",
+      "обходной доступ"
     ]
   },
   {
@@ -12786,6 +13769,9 @@
     "speak": "Cracker",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "компьютерный взломщик"
     ]
   },
   {
@@ -12810,6 +13796,9 @@
     "speak": "To gain access",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "получить доступ"
     ]
   },
   {
@@ -12834,6 +13823,9 @@
     "speak": "Sensitive information",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "конфиденциальные данные"
     ]
   },
   {
@@ -12932,6 +13924,10 @@
     "speak": "Host file",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "файл хозяин",
+      "файл носитель"
     ]
   },
   {
@@ -13005,6 +14001,10 @@
     "speak": "To protect against computer viruses",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "антивирусная защита",
+      "защита от вирусов"
     ]
   },
   {
@@ -13079,6 +14079,9 @@
     "speak": "Up-to-date",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "обновленный"
     ]
   },
   {
@@ -13103,6 +14106,10 @@
     "speak": "Antivirus software",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "антивирус",
+      "антивирусное по"
     ]
   },
   {
@@ -13127,6 +14134,9 @@
     "speak": "Anti-malware software",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "защита от вредоносного по"
     ]
   },
   {
@@ -13152,6 +14162,10 @@
     "speak": "Read-only memory",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "пзу",
+      "ром"
     ]
   },
   {
@@ -13225,6 +14239,10 @@
     "speak": "Random access memory",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "оперативка",
+      "рам"
     ]
   },
   {
@@ -13322,6 +14340,11 @@
     "speak": "Data transfer",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "передавать данные",
+      "перенос данных",
+      "система передачи данных"
     ]
   },
   {
@@ -13370,6 +14393,93 @@
     "speak": "BIOS",
     "sets": [
       "lex3"
+    ],
+    "voiceAliases": [
+      "биос",
+      "базовая система ввода вывода"
     ]
+  },
+  {
+    "id": 542,
+    "en": "support the Internet",
+    "pron": "—",
+    "ru": "поддерживать Интернет, обеспечивать его работу",
+    "ruVariants": [],
+    "aliases": [
+      "поддерживать Интернет, обеспечивать его работу",
+      "поддерживать Интернет",
+      "обеспечивать его работу"
+    ],
+    "locations": [
+      {
+        "page": "",
+        "exercise": "Первое фото · словосочетания",
+        "group": "unified_photo1_phrases",
+        "order": 5,
+        "set": "unified",
+        "ruOverride": "поддерживать Интернет, обеспечивать его работу"
+      }
+    ],
+    "speak": "support the Internet",
+    "sets": [
+      "unified"
+    ],
+    "voiceAliases": []
+  },
+  {
+    "id": 543,
+    "en": "to provide both ... and ... (for)",
+    "pron": "ту прова́йд боус ... энд ... (фор)",
+    "ru": "предоставлять как …, так и … (для), обеспечивать и …, и …",
+    "ruVariants": [],
+    "aliases": [
+      "предоставлять как …, так и … (для), обеспечивать и …, и …",
+      "предоставлять как …",
+      "так и … (для)",
+      "обеспечивать и …",
+      "и …"
+    ],
+    "locations": [
+      {
+        "page": "",
+        "exercise": "Первое фото · словосочетания",
+        "group": "unified_photo1_phrases",
+        "order": 10,
+        "set": "unified",
+        "ruOverride": "предоставлять как …, так и … (для), обеспечивать и …, и …"
+      }
+    ],
+    "speak": "to provide both ... and ... (for)",
+    "sets": [
+      "unified"
+    ],
+    "voiceAliases": []
+  },
+  {
+    "id": 544,
+    "en": "a twisted pair",
+    "pron": "э туи́стид пэр",
+    "ru": "витая пара, пара скрученных проводов",
+    "ruVariants": [],
+    "aliases": [
+      "витая пара, пара скрученных проводов",
+      "витая пара",
+      "пара скрученных проводов"
+    ],
+    "locations": [
+      {
+        "page": "",
+        "exercise": "Второе фото · словосочетания",
+        "group": "unified_photo2_phrases",
+        "order": 5,
+        "set": "unified",
+        "ruOverride": "витая пара, пара скрученных проводов"
+      }
+    ],
+    "speak": "a twisted pair",
+    "sets": [
+      "unified"
+    ],
+    "voiceAliases": []
   }
 ]
